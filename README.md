@@ -21,9 +21,22 @@ Ce repository contient un guide exhaustif couvrant **toute la documentation** de
 | 9 | **Déploiement** | Local → Docker → VPS → VPS+Tailscale, backup, sécurité par type |
 | 10 | **Cheatsheet** | Commandes CLI, syntaxe cron, sélection modèles, troubleshooting |
 
-## Fichier Principal
+## Fichiers
 
-**[`openclaw-guide-complet.md`](./openclaw-guide-complet.md)** -- Le guide complet (~1800 lignes) avec tous les snippets de code, configs JSON/YAML, tableaux et templates intégralement reproduits.
+| Fichier | Description |
+|---------|-------------|
+| **[`openclaw-guide-complet.md`](./openclaw-guide-complet.md)** | Le guide complet (~2500 lignes) avec tous les snippets de code, configs JSON/YAML, tableaux et templates |
+| **[`IMPLEMENTATION.md`](./IMPLEMENTATION.md)** | Guide d'implémentation pour Claude Code sur VPS -- analyse des gaps, configs exactes, instructions step-by-step |
+
+### IMPLEMENTATION.md
+
+Instructions completes pour que Claude Code (sur un VPS Docker) applique les best practices du guide a une installation existante. Contient :
+
+- **Analyse des gaps** entre la config actuelle (`openclaw-config`) et les recommandations du guide
+- **Configs exactes** a ajouter : hooks (boot-md, session-memory, command-logger), tool policies, sandbox, logging
+- **Fichiers a modifier** : IDENTITY.md, HEARTBEAT.md, TOOLS.md, openclaw.json
+- **Script de backup** et checklist de verification post-implementation
+- **Commandes Docker** pour appliquer et valider
 
 ## Pourquoi Ce Guide ?
 
